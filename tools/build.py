@@ -19,5 +19,5 @@ open('index.html', 'w').write(f'''<!doctype html><html lang="ja"><head><meta cha
 <meta name="robots" content="noindex"><title>{T}</title><meta name="description" content="{D}"><meta property="og:title" content="{T}"><meta property="og:description" content="{D}">
 <meta property="og:type" content="website"><meta property="og:url" content="{U}"><meta property="og:image" content="{U}out/1-og.jpg"><meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="out/1-32.png"><style>{CSS}</style></head><body><div class="wrap"><h1>{T}</h1>
-<p class="lead">{D} 番号で選んでください。透過版が正本、地色つきは見せ方用です。</p>{cards}</div></body></html>''')
+<p class="lead">{D} 番号で選んでください。透過版が正本、地色つきは見せ方用です。 <a href="v2/">細部修正5案（本を外して目と耳を文字に）はこちら</a></p>{cards}</div></body></html>''')
 print('ok')

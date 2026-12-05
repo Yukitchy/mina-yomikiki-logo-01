@@ -19,7 +19,7 @@ def run(n):
     w = square(unwhite(Image.open(f'gen/{n}.png'))).resize((1024, 1024), Image.LANCZOS); w.save(f'out/{n}.png')
     t = Image.new('RGBA', (1024, 1024)); m = Image.new('L', (1024, 1024)); ImageDraw.Draw(m).rounded_rectangle((0, 0, 1023, 1023), 230, fill=255)
     t.paste(Image.new('RGBA', (1024, 1024), '#F7F5F3'), mask=m); l = w.resize((860, 860), Image.LANCZOS); t.alpha_composite(l, (82, 82)); t.save(f'out/{n}-tile.png')
-    t.resize((180, 180), Image.LANCZOS).save(f'out/{n}-180.png'); t.resize((32, 32), Image.LANCZOS).save(f'out/{n}-32.png')
+    t.resize((180, 180), Image.LANCZOS).save(f'out/{n}-180.png'); t.resize((32, 32), Image.LANCZOS).save(f'out/{n}-32.png'); w.resize((16, 16), Image.LANCZOS).save(f'out/{n}-16.png')  # 16pxは透過のまま（本番faviconと同じ）
     og = Image.new('RGB', (1200, 630), '#F7F5F3'); og.paste(w.resize((520, 520), Image.LANCZOS), (340, 55), w.resize((520, 520))); og.save(f'out/{n}-og.jpg', quality=90)
     print(n, 'ok')
 for n in sys.argv[1:]: run(n)
