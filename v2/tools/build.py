@@ -19,5 +19,5 @@ open('index.html', 'w').write(f'''<!doctype html><html lang="ja"><head><meta cha
 <meta name="robots" content="noindex"><title>{T}</title><meta name="description" content="{D}"><meta property="og:title" content="{T}"><meta property="og:description" content="{D}">
 <meta property="og:type" content="website"><meta property="og:url" content="{U}"><meta property="og:image" content="{U}out/1-og.jpg"><meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="out/1-32.png"><style>{CSS}</style></head><body><div class="wrap"><h1>{T}</h1>
-<p class="lead">{D} 番号で選んでください。透過版が正本、地色つきは見せ方用です。</p><section class="card" id="a0"><div><div class="no">今の案5</div><div class="name">ヘッドホンと本</div><p class="note">比較用。下の本を外すのが今回の修正です。</p></div><div class="row"><figure><div class="chk"><img src="../seihon/yomikiki-5.png" alt="今の案5"></div><figcaption>透過（現行）</figcaption></figure></div></section>{cards}</div></body></html>''')
+<p class="lead">{D}番号で選んでください。透過版が正本、地色つきは見せ方用です。</p><section class="card" id="a0"><div><div class="no">今の案5</div><div class="name">ヘッドホンと本</div><p class="note">比較用。下の本を外すのが今回の修正です。</p></div><div class="row"><figure><div class="chk"><img src="../seihon/yomikiki-5.png" alt="今の案5"></div><figcaption>透過（現行）</figcaption></figure></div></section>{cards}</div></body></html>''')
 print('ok')
